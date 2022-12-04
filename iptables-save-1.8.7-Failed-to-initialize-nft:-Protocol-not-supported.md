@@ -1,0 +1,2 @@
+In case there was a kernel upgrade, there is a need of rebooting before continuing the process.
+More information could be found here: https://superuser.com/questions/1480986/iptables-1-8-2-failed-to-initialize-nft-protocol-not-supported
